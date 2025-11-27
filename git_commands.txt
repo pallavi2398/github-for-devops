@@ -1,0 +1,7 @@
+
+  412  git init
+  414  git status
+  416  git add testing.py
+  418  git commit -m "added testing files"
+  420  rm testing.py
+  423  git restore testing.py
